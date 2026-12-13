@@ -1,0 +1,111 @@
+{
+  "contact_messages": [
+    {
+      "id": "9c0f269e-fc0f-412d-aa76-e8769ee1f4f6",
+      "name": "Husen Adem Husen",
+      "email": "igguumuude@gmail.com",
+      "subject": "I can't found cpanel?",
+      "message": "dxggf",
+      "created_at": "2026-07-19T20:26:49.432Z"
+    },
+    {
+      "id": "bf834665-a0fb-427e-bdb5-bf110a21a7a8",
+      "name": "Test User",
+      "email": "test@example.com",
+      "subject": "Contact test",
+      "message": "Testing contact save",
+      "created_at": "2026-07-19T20:22:20.695Z"
+    },
+    {
+      "id": "3de2fd72-ce73-4dfa-938e-f8889dfe6fb1",
+      "name": "Test User",
+      "email": "test@example.com",
+      "subject": "Contact test",
+      "message": "Testing contact save",
+      "created_at": "2026-07-19T20:16:33.409Z"
+    },
+    {
+      "id": "46866793-43a5-408a-8e5d-fd16658c076b",
+      "name": "Test User",
+      "email": "test@example.com",
+      "subject": "Contact test",
+      "message": "Testing contact save",
+      "created_at": "2026-07-19T20:15:24.627Z"
+    },
+    {
+      "id": "bb9801f0-dc39-4a59-98d4-39282c74b782",
+      "name": "Test User",
+      "email": "test@example.com",
+      "subject": "Contact test",
+      "message": "Testing contact save",
+      "created_at": "2026-07-19T20:14:01.307Z"
+    }
+  ],
+  "newsletter_subscribers": [
+    {
+      "id": "2b472b8d-f832-460f-8b17-903287631d15",
+      "email": "subscriber@example.com",
+      "subscribed_at": "2026-07-19T20:22:22.566Z"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "demo-blog-from-admin-668503",
+      "title": "Demo Blog From Admin",
+      "body": "Paragraph one.\n\nParagraph two.",
+      "category": "Demo",
+      "author": "Admin",
+      "image_url": "https://picsum.photos/seed/demo-blog/1200/700",
+      "published_at": "2026-07-19T20:24:28.504Z"
+    },
+    {
+      "slug": "demo-blog-from-admin-584525",
+      "title": "Demo Blog From Admin",
+      "body": "Paragraph one.\n\nParagraph two.",
+      "category": "Demo",
+      "author": "Admin",
+      "image_url": "https://picsum.photos/seed/demo-blog/1200/700",
+      "published_at": "2026-07-19T20:23:04.528Z"
+    }
+  ],
+  "events": [
+    {
+      "slug": "demo-event-from-admin-670174",
+      "title": "Demo Event From Admin",
+      "event_date": "2026-09-01",
+      "event_time": "10:00 AM - 12:00 PM",
+      "location": "Adama",
+      "location_detail": "Adama, Oromia",
+      "description": "Demo event description",
+      "image_url": "https://picsum.photos/seed/demo-event/1200/700"
+    },
+    {
+      "slug": "demo-event-from-admin-584599",
+      "title": "Demo Event From Admin",
+      "event_date": "2026-09-01",
+      "event_time": "10:00 AM - 12:00 PM",
+      "location": "Adama",
+      "location_detail": "Adama, Oromia",
+      "description": "Demo event description",
+      "image_url": "https://picsum.photos/seed/demo-event/1200/700"
+    }
+  ],
+  "gallery_items": [
+    {
+      "slug": "demo-gallery-photo-672647",
+      "title": "Demo Gallery Photo",
+      "caption": "Demo gallery caption",
+      "category": "Demo",
+      "image_url": "https://picsum.photos/seed/demo-gallery/700/700",
+      "created_at": "2026-07-19T20:24:32.652Z"
+    },
+    {
+      "slug": "demo-gallery-photo-584662",
+      "title": "Demo Gallery Photo",
+      "caption": "Demo gallery caption",
+      "category": "Demo",
+      "image_url": "https://picsum.photos/seed/demo-gallery/700/700",
+      "created_at": "2026-07-19T20:23:04.666Z"
+    }
+  ]
+}
