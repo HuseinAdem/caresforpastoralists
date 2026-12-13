@@ -37,8 +37,12 @@ function parseDatabaseUrl(rawUrl: string): PoolOptions | null {
 const databaseUrl = process.env.DATABASE_URL?.trim()
 const parsedFromUrl = databaseUrl ? parseDatabaseUrl(databaseUrl) : null
 
+const resolvedHost = parsedFromUrl?.host ?? process.env.MYSQL_HOST ?? 'localhost'
+const isLocalHost = resolvedHost === 'localhost' || resolvedHost === '127.0.0.1'
+const useSsl = process.env.MYSQL_SSL === 'true' || !isLocalHost
+
 const poolConfig: PoolOptions = {
-  host: parsedFromUrl?.host ?? process.env.MYSQL_HOST ?? 'localhost',
+  host: resolvedHost,
   port: parsedFromUrl?.port ?? Number(process.env.MYSQL_PORT ?? 3306),
   user: parsedFromUrl?.user ?? process.env.MYSQL_USER ?? 'root',
   password: parsedFromUrl?.password ?? process.env.MYSQL_PASSWORD ?? '',
@@ -48,6 +52,14 @@ const poolConfig: PoolOptions = {
   multipleStatements: true,
   enableKeepAlive: true,
   allowPublicKeyRetrieval,
+  ...(useSsl
+    ? {
+        ssl: {
+          minVersion: 'TLSv1.2',
+          rejectUnauthorized: true,
+        },
+      }
+    : {}),
   // Return MySQL DATE columns (e.g. event_date) as exact 'YYYY-MM-DD' strings
   // so local timezone offsets never shift a calendar date by a day.
   dateStrings: ['DATE'],
