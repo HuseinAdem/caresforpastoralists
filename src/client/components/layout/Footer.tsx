@@ -33,7 +33,7 @@ export function Footer() {
             <p className="text-sm text-mist-100/80">P.O. Box: {site.poBox}</p>
             <p className="text-sm text-mist-100/80">Phone 1: 0966884291 {site.phone}</p>
             <a href={`tel:+${site.whatsapp}`} className="text-sm text-mist-100/80 hover:text-amber-400">
-              Phone: {site.phone}
+              Phone 2: {site.phone}
             </a>
             <a href={`mailto:${site.email}`} className="text-sm text-mist-100/80 hover:text-amber-400">
               Email: {site.email}
